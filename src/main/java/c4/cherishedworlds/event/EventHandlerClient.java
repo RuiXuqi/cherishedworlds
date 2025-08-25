@@ -20,6 +20,7 @@
 package c4.cherishedworlds.event;
 
 import c4.cherishedworlds.CherishedWorlds;
+import c4.cherishedworlds.Tags;
 import c4.cherishedworlds.core.FavoriteWorldsList;
 import c4.cherishedworlds.core.OTGIntegration;
 import c4.cherishedworlds.core.ReflectionAccessor;
@@ -41,7 +42,7 @@ import java.util.List;
 
 public class EventHandlerClient {
 
-    public static final ResourceLocation STAR_ICON = new ResourceLocation(CherishedWorlds.MODID, "textures/gui/staricon.png");
+    public static final ResourceLocation STAR_ICON = new ResourceLocation(Tags.MOD_ID, "textures/gui/staricon.png");
 
     @SubscribeEvent
     public void onGuiDrawScreen(GuiScreenEvent.DrawScreenEvent.Post evt) {

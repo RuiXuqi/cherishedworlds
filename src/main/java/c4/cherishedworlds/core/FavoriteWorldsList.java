@@ -20,6 +20,7 @@
 package c4.cherishedworlds.core;
 
 import c4.cherishedworlds.CherishedWorlds;
+import c4.cherishedworlds.Tags;
 import com.google.common.collect.Sets;
 import net.minecraft.nbt.CompressedStreamTools;
 import net.minecraft.nbt.NBTTagCompound;
@@ -40,7 +41,7 @@ public class FavoriteWorldsList {
 
         try {
             favorites.clear();
-            File file = new File(Loader.instance().getConfigDir(), CherishedWorlds.MODID + "/favorites.dat");
+            File file = new File(Loader.instance().getConfigDir(), Tags.MOD_ID + "/favorites.dat");
             NBTTagCompound nbttagcompound = CompressedStreamTools.read(file);
 
             if (nbttagcompound == null) {
@@ -67,7 +68,7 @@ public class FavoriteWorldsList {
             }
             NBTTagCompound nbttagcompound = new NBTTagCompound();
             nbttagcompound.setTag("favorites", nbttaglist);
-            File file = new File(Loader.instance().getConfigDir(), CherishedWorlds.MODID + "/favorites.dat");
+            File file = new File(Loader.instance().getConfigDir(), Tags.MOD_ID + "/favorites.dat");
 
             if (!file.exists()) {
                 FileUtils.forceMkdirParent(file);

@@ -31,17 +31,14 @@ import net.minecraftforge.fml.common.event.FMLPreInitializationEvent;
 import org.apache.logging.log4j.Level;
 import org.apache.logging.log4j.Logger;
 
-@Mod(   modid = CherishedWorlds.MODID,
-        name = CherishedWorlds.NAME,
-        version = "@VERSION@",
+@Mod(   modid = Tags.MOD_ID,
+        name = Tags.MOD_NAME,
+        version = Tags.VERSION,
         dependencies = "required-after:forge@[14.23.5.2768,)",
         acceptedMinecraftVersions = "[1.12, 1.13)",
         certificateFingerprint = "@FINGERPRINT@",
         clientSideOnly = true)
 public class CherishedWorlds {
-
-    public static final String MODID = "cherishedworlds";
-    public static final String NAME = "Cherished Worlds";
 
     public static Logger logger;
     public static boolean isOtgLoaded = false;
